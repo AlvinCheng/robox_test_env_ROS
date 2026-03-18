@@ -1,0 +1,19 @@
+#!/bin/bash
+
+
+SCRIPT_PATH=`dirname "$(realpath $0)"`
+echo ${SCRIPT_PATH}
+
+if [ -f /home/ninetripod/workspace/Robox/ROS/synced ]; then
+    echo "already synced"
+else
+    rm /home/ninetripod/workspace/Robox/ROS -rf
+    tar xzvf ${SCRIPT_PATH}/resource/latest_robox/*.tar.gz -C /home/ninetripod/workspace/Robox/
+    rsync -avPz  ${SCRIPT_PATH}/resource/test_env/devel_lib/ /home/ninetripod/workspace/Robox/ROS/ws/devel/lib/
+    rsync -avPz  ${SCRIPT_PATH}/resource/test_env/res_generic_lib/ /home/ninetripod/workspace/Robox/ROS/ws/res/generic_lib
+fi
+
+echo "synced" > /home/ninetripod/workspace/Robox/ROS/synced
+echo "DVT3" > ~/robot_config/model.txt
+
+python rqt_mmi --repair

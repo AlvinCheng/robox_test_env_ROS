@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: docking
+Description: Description of docking
+Version: 1.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: temi_logger generic_lib tf dynamic_reconfigure rosbag

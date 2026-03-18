@@ -1,0 +1,7 @@
+#version 0.1
+
+device: "/dev/lidar"
+connection_type: "uart"
+rate_list: [500000]
+max_distance: 40
+speed_rpm: 600

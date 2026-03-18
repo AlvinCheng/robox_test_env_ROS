@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: tof_bottom
+Description: Description of tof_bottom
+Version: 0.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: 

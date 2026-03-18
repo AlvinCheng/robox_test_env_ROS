@@ -1,0 +1,50 @@
+#!/usr/bin/env python
+
+import os
+import sys
+
+from PyQt5.QtWidgets import QApplication
+
+from ui.main_ui import MainWin
+from utils import config, helpers
+import subprocess
+from utils import test_env_helpers
+from time import sleep
+
+if len(sys.argv) > 1:
+    if "--force" in sys.argv:
+        config.TEST_MODE_FORCE = True
+    if "--debug" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_DEBUG
+    if "--factory" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_FACTORY
+        if len(sys.argv) > 2:
+            config.U_disk_floder = sys.argv[2]
+    elif "--office" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_OFFICE
+    elif "--mb" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_MB
+    elif "--head" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_HEAD
+    elif "--repair" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_REPAIR
+    elif "--repair_cal" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_TOP_GROUND_TF_CALIBRATION
+    elif "--upgrade" in sys.argv:
+        config.TEST_MODE = config.TEST_MODE_UPGRADE
+
+else:
+    # default settings
+    config.TEST_MODE = config.TEST_MODE_FACTORY
+    config.U_disk_floder = ""
+
+test_env_helpers.prepare_test_env()
+scripts_dir_path = os.path.join(config.ROOT_DIR, 'scripts')
+LD_LIBRARY_PATH = os.getenv('LD_LIBRARY_PATH')
+os.putenv("LD_LIBRARY_PATH","{}:{}".format(LD_LIBRARY_PATH,scripts_dir_path))
+os.system("echo $LD_LIBRARY_PATH")
+sleep(3)
+app = QApplication(sys.argv)
+widget = MainWin()
+widget.show()
+sys.exit(app.exec_())

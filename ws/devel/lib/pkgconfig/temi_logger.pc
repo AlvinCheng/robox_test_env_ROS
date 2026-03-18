@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: temi_logger
+Description: Description of temi_logger
+Version: 0.0.0
+Cflags: -I/home/temi/workspace/Robox/ROS/ws/src/temi_logger/include
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib -ltemi_logger
+Requires: 

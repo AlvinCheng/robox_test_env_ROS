@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: ground_camera_pub
+Description: Description of ground_camera_pub
+Version: 1.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: generic_lib camera_drv_lib tf rosbag roscpp sensor_msgs std_msgs temi_logger dynamic_reconfigure cv_bridge image_transport pcl_conversions

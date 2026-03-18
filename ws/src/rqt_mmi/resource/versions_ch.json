@@ -1,0 +1,91 @@
+{
+    "apkVersions": [
+        {
+            "actual": "",
+            "expected": "18097",
+            "key": "com.roboteam.teamy.china",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "710",
+            "key": "com.roboteam.teamy.camera.china",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "298",
+            "key": "com.roboteam.teamy.videodemo.china",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "73",
+            "key": "com.robotemi.dingdang.authqqmusic.china",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "99",
+            "key": "com.roboteam.teamy.engineering",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "13",
+            "key": "com.robotemi.face",
+            "passed": false            
+        },
+        {
+            "actual": "",
+            "expected": "62962514",
+            "key": "com.google.android.inputmethod.latin",
+            "passed": false  
+        }
+        ,
+        {
+            "actual": "",
+            "expected": "24",
+            "key": "com.robotemi.launcher.captiveportal",
+            "passed": false  
+        }
+    ],
+    "firmwareVersions": [
+        {
+            "actual": "",
+            "expected": "13.2.3",
+            "key": "mb_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "8.8.3",
+            "key": "audio_tilt_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "5.2.3",
+            "key": "head_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "1.1",
+            "key": "lidar_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "134.07",
+            "key": "robox_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "20220907.063526",
+            "key": "lucky_star_tablet_version",
+            "passed": false
+        }
+    ]
+}

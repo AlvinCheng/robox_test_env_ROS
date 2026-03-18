@@ -1,0 +1,10 @@
+HOW TO DOWNLOAD robox and apk
+0.log in monitor and will create new file in  ./mqtt_tokens/_jwt_token_prod.txt
+1.copy _jwt_token_prod.txt to rota folder
+2.python rota4.py prod-global -q a4cc84e0-bb86-11ea-b78b-c5f2087f841ba4cc84e0-bb86-11ea-b78b-c5f2087f841b
+
+'a4cc84e0......' is from roduction release notes
+
+3.get the payload id and create a json file name such as 120_10_global.json ,then copy the content received from server by payload id.
+
+4.run download_from_json.py script and you will get the robox and apk

@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: command_parser
+Description: Description of command_parser
+Version: 0.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: 

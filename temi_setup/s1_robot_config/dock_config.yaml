@@ -1,0 +1,8 @@
+version: 0.1
+
+dock_detector_type: line_dock_detector
+# common configs
+laser_point_min_intensity: 150
+laser_point_max_intensity: 255
+laser_point_max_distance: 1.5
+

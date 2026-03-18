@@ -1,0 +1,71 @@
+# depth camera set parameters
+depth_camera_fps: 30
+depth_camera_width: 160
+depth_camera_height: 120
+
+ir_camera_fps: 30
+ir_camera_width: 320
+ir_camera_height: 200
+
+depth_camera_downsample_scale: 2
+# depth camera internal parameters resolution
+depth_camera_original_resolution_x: 640
+depth_camera_original_resolution_y: 400
+
+ignored_rows_in_robot_front: 4 # -1, don't ignore any rows
+min_available_depth_distance: 0.05 # meter, filter includes this distance
+
+obstacle_detector:
+    max_pitch: 2.
+    max_roll: 5.
+    min_pitch: -2.
+    ransac_plane_distance_thersh: 0.005
+    z_inliner_bottom_thresh: -0.03
+    z_inliner_upper_thresh_intercept: 0.03
+    z_inliner_upper_thresh_slope: 0.005
+    min_cluster_size: 5
+    max_cluster_size: 20000
+    cluster_distance_thersh: 0.1
+    min_point_indices: 0
+    min_area: 0.0
+    max_area: 10.0
+    density: 0
+
+grid_width: 150
+grid_height: 150
+grid_resolution: 0.01
+
+plane_fit_height_upper_thresh: 0.02
+plane_fit_height_lower_thresh: -0.02
+near_obstacle_height_thresh: 0.02  # threshold within distance < 0.8m
+far_obstacle_height_thresh: 0.05   # threshold at distance 1.6m
+extra_tolerance_for_low_points: 0.01
+steep_grid_threshold: 0.005
+abyss_height_thresh: -0.05
+obstacle_centroid_z_upper_thresh: 0.02
+obstacle_centroid_z_lower_thresh: -0.03
+obstacle_area_small_thresh: 0.0005
+obstacle_area_large_thresh: 0.04
+
+# filters
+enable_slope_detection: false
+dark_floor_filter_state: true
+obstacles_filter_state: true
+stairs_filter_state: false
+
+# debug
+turn_on_rgb_camera: false
+show_raw_depth: false
+show_raw_label_image_obstacle: false
+show_top_down_cluser: false
+show_seperated_layer_reslt: false
+show_clustered_label_image: false
+
+# camera calibration
+auto_calibration: true
+theoretical_x: 0.025
+theoretical_y: -0.02
+theoretical_z: 0.2649
+theoretical_yaw: 1.55
+theoretical_roll: 1.9924
+theoretical_pitch: 0.0007

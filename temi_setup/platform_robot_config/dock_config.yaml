@@ -1,0 +1,15 @@
+version: 0.1
+
+dock_detector_type: v_dock_detector
+# common configs
+laser_point_min_intensity: 205
+laser_point_max_intensity: 255
+laser_point_max_distance: 1.5
+
+# specific for v detector
+min_points_in_single_line: 8
+max_distance_for_point_in_line: 0.03
+dock_mark_length: 0.105
+dock_mark_angle: 1.91986
+dock_mark_length_tolerance: 0.08
+dock_mark_angle_tolerance: 0.5236

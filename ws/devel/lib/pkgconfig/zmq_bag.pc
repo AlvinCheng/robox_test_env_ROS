@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: zmq_bag
+Description: Description of zmq_bag
+Version: 0.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: 

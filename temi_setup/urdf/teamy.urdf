@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="teamy">
+  <link name="base_link">
+    <visual>
+      <geometry>
+         <mesh filename="package://urdf_sim_tutorial/urdf/temi.STL" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+      <origin rpy="1.5708 0 1.5708" xyz="0.115 0.0 0.0"/>
+    </visual>
+  </link>
+</robot>

@@ -1,0 +1,33 @@
+{
+    "detector_options": {
+        "max_pitch": 2,
+        "max_roll": 5,
+        "min_pitch": -2,
+        "ransac_plane_distance_thersh": 0.005,
+        "z_inliner_bottom_thresh": -0.03,
+        "z_inliner_upper_thresh_intercept": 0.03,
+        "z_inliner_upper_thresh_slope": 0.005,
+        "min_cluster_size":5,
+        "max_cluster_size":20000,
+        "cluster_distance_thersh":0.1
+    },
+    "plane_fit_height_upper_thresh":0.02,
+    "plane_fit_height_lower_thresh":-0.02,
+    "obstacle_height_thresh": 0.05,
+    "abyss_height_thresh": -0.05,
+    "abyss_height_side_thresh":-0.05,
+    "abyss_slope_angle_thresh":0.3,
+    "obstacle_centroid_z_upper_thresh": 0.02,    
+    "obstacle_centroid_z_lower_thresh": -0.03,
+    "obstacle_area_small_thresh": 0.001,
+    "obstacle_area_large_thresh": 0.05,
+    "dark_floor_filter_state": true,
+    "obstacles_filter_state": false,
+    "stairs_filter_state": true,
+    "turn_on_rgb_camera":false,
+    "show_raw_depth":false,
+    "show_raw_label_image_obstacle": false,
+    "show_top_down_cluser":false,    
+    "show_seperated_layer_reslt":false,
+    "show_clustered_label_image":false
+}

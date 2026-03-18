@@ -1,0 +1,26 @@
+min_angle_dif_between_objects=0.5;
+max_eucl_xy_distance_between_objects=0.5;
+max_eucl_z_distance_between_objects=0.5;
+min_points_of_object=3;
+min_eucl_size_of_object=0.45;
+p_disparity_topic_="/camera/depth/image_rect";
+p_camera_info_topic_="/camera/depth/camera_info";
+p_point_cloud_topic_="/camera/depth/points";
+p_base_dir_name_="  ";
+p_type_class_="Positive/Head";
+p_opp_mode_= 0;
+p_capture_rate_=3;
+ser=0;
+p_file_type_="head_";
+p_file_type_=".bmp";
+show_image=false;
+p_ann_classifier_dir_="ann1.nn";
+p_human_detection_thresh_=4;
+p_cout_detect_rate_=20;
+p_detect_rate_=2;
+p_camera_depth_frame_="/head_depth_frame";
+
+
+
+  
+  

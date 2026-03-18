@@ -1,0 +1,54 @@
+depth_camera_fps: 15
+depth_camera_width: 320
+depth_camera_height: 200
+
+rgb_camera_fps: 10
+rgb_camera_width: 640
+rgb_camera_height: 480
+# depth camera internal parameters resolution
+depth_camera_original_resolution_x: 640
+depth_camera_original_resolution_y: 400
+rgb_camera_original_resolution_x: 640
+rgb_camera_original_resolution_y: 480
+
+record: false
+play: false
+depth_search_max_distance: 2000
+depth_target_out_of_field_thresh: 20
+target_min_pixel_distance_from_end_of_frame: 20
+target_large_pixels_size: 100
+depth_min_distance: 50
+depth_histogram_min_valid_pixels: 150
+depth_max_dist_from_chosen_bin: 150
+depth_init_target_offset_before_tracking: 0
+image_position_default: -1
+valid_registration_pixel: 0
+depth_buffer_size: 2
+depth_min_valid_tracking_points: 2
+depth_max_dist_from_target_thresh_jump: 8
+depth_dist_from_target_thresh_jump: 2
+person_detection_max_distance_mm: 1500
+far_target_significant_pixel_amount_upper_edge_thresh: 5
+close_target_significant_pixel_amount_upper_edge_thresh: 15
+rgb_camera_resized_width: 300
+rgb_camera_resized_height: 300
+laser_object_out_of_field_of_view_ang: 0.25
+laser_object_extremly_close_dist: 0.2
+laser_object_extremly_far_dist: 0.8
+time_to_wait_before_search: 10
+depth_missed_frames_num_before_reporting_to_health_monitor: 20
+depth_missed_frames_grace_time_before_reporting_to_health_monitor: 20.0
+depth_low_frame_check_time_window: 1.0
+depth_time_from_last_low_frame_rate_exception: 2.0
+depth_invalid_pixel_mm: 1
+depth_far_pixel_mm: 3000
+depth_max_distance_between_target_candidate_and_laser_object: 0.3
+mm_to_meter: 0.001
+meter_to_mm: 1000.
+phase_to_mm: 2.44
+defalut_tilt_velocity: 2499
+mobilenet_box_priors_file: "/workspace/Robox/ROS/ws/res/depth_track/model/box_priors.txt"
+mobilenet_tf_lite_file: "/workspace/Robox/ROS/ws/res/depth_track/model/mobilenet_ssd.tflite"
+
+frame_validation_start_time: 5.0
+frame_validation_end_time: 7.0

@@ -1,0 +1,68 @@
+k_best_hypotheses : 0 # ID number
+hypothesis_id : 50000 # Hypothesis ID number
+id : 50000 # ID number
+id2 : 50000 # ID number
+print : false # A Boolean parameter
+camera_com_print : false # A Boolean parameter
+mht_print : false # A Boolean parameter
+count_print : false # A Boolean parameter
+show_static_objects : false # A Boolean parameter
+show_untracked_objects : false # A Boolean parameter
+marker_lifetime : 0.2 # marker lifetime
+Pdet_dynamic : 0.5 # P detected dynamic
+Ppai_dynamic : 0.6 # P detected dynamic
+Pdet_static : 0.15 # P detected static
+Pocc_dynamic : 0.4 # P occluded dynamic
+Pocc_static : 0.65 # P occluded static
+Pdel_dynamic : 0.2 # P deleted dynamic
+Pdel_static : 0.2 # P deleted static
+Pnew_dynamic : 0.001 # P new dynamic
+Pnew_static : 0.1 # P new static
+use_rec_frame : false # A Boolean parameter
+dist_between_legs : 0.6 # Distance between two legs (m
+dist_one_pt_thresh : 0.03 # Distance between pts to create an object (m
+dist_two_pt_thresh : 0.07 # Distance between pts to create an object (m
+two_leg_thresh : 0.35 # Two leg thresh (m
+one_leg_thresh : 0.45 # Dist thresh (m
+dead_zone_thresh : 0.8 # p1
+static_obj_thresh : 0.65 # Distancld_dyn_objs.objects.at( i .lasere defining a static objects
+static_2_dynamic_max_range : 1.2 # static to dynamic conversion max range
+close_distance : 1.3 # Distance in which a dynamic object can't be less than the leg_min_scale_thresh
+leg_min_scale_thersh : 0.09 # Minimum leg scale for a leg at distance shoter than close_distance
+static_obj_max_iteration_movement : 0.3 # Distance defining max movement of static objects
+pairing_problem_thresh : 0.2 # p1
+detection_threshold : 0.7 # leg thresh
+laser_merge_thresh : 0.25 # p1
+laser_merge_percent_thresh : 0.2 # p1
+smallest_N : 1 # Number of points
+smallest_N_dist : 3.0 # p1
+small_mask : 5 # Number of points
+big_mask : 9 # Number of points
+predict_sigma : 0.2 # p1
+div_predict_sigma : 0.2 # p1
+match_sigma : 0.2 # p1
+div_match_sigma : 0.2 # p1
+angular_sigma : 1.0 # p1
+linear_sigma : 1.0 # p1
+leg_2_fat : 1.5 # p1
+signifcant_change : 1.2 # p1
+signifcantly_smaller : 1.4 # p1
+merge_leg_thresh : 0.33 # Leg merging thresh
+ang_speed_thresh : 0.05 # Ang speed thresg
+# param2 : 82.5 # p2
+# param3 : 200.0 # p3
+# param4 : 300.0 # p4
+ang1 : 1.13 # p1
+ang2 : 1.95 # p2
+ang3 : 4.27 # p3
+ang4 : 5.10 # p4
+camera_side_ang : 35 # p1
+camera_ud_ang : 30 # p2
+smallest_N_thresh : 0.1 # N1 thresh
+map_delay : 0.3 # map_delay
+time_of_smallest_N_thresh : 2.0 # N1 thresh time
+hist_id : 50000 # hist_id
+histogram : false # histogram
+mean_intensity_bool : true # mean_intensity
+recording_frame_str : "" # A string parameter
+automation_mode : false # automation_mode

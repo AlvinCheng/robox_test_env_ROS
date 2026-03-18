@@ -1,0 +1,6 @@
+#!/bin/bash
+
+
+SCRIPT_PATH=`dirname "$(realpath $0)"`
+echo ${SCRIPT_PATH}
+python rqt_mmi --head

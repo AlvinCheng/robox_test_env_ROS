@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: generic_lib
+Description: Description of generic_lib
+Version: 1.0.0
+Cflags: -I/home/temi/workspace/Robox/ROS/ws/devel/include -I/home/temi/workspace/Robox/ROS/ws/src/generic_lib/include -I/home/temi/workspace/Robox/ROS/ws/src/generic_lib/src
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib -lgeneric_lib
+Requires: 

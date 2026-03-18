@@ -1,0 +1,43 @@
+#! /bin/bash
+### BEGIN INIT INFO
+# Provides:          robot-startup
+# Required-Start:    $remote_fs $syslog
+# Required-Stop:     $remote_fs $syslog
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: Start or stop the robot-daemon.
+# Description:       Enable service provided by robot-daemon.
+### END INIT INFO
+
+# /etc/init.d/start_robot
+ROS_USER=temi_fake_user
+
+start() {
+  su ${ROS_USER} -c "/home/$ROS_USER/startup_scripts/start_robot.sh &"
+}
+
+stop() {
+  su ${ROS_USER} -c "sh /home/$ROS_USER/startup_scripts/stop_robot.sh &" 
+}
+
+# carry out specific functions when asked by the system
+case "$1" in
+  start)
+    start
+    ;;
+  stop)
+    stop
+    ;;
+  restart)
+    stop
+    sleep 3
+    start
+    ;;
+  *)
+    echo "Usage: $0 {start|stop|restart}"
+    exit 1
+    ;;
+esac
+exit 0
+
+

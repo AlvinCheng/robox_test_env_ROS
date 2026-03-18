@@ -1,0 +1,8 @@
+#!/bin/bash
+
+if [ -d "/mnt/FactoryShare/temi_share" ]; then
+    rsync -avPz --delete --exclude '.git' --exclude 'resource/latest_fws/ls' --exclude 'resource/test_env' --exclude 'resource/latest_robox' . /mnt/FactoryShare/temi_share/Robox/ROS/ws/src/rqt_mmi/
+fi
+sync
+
+

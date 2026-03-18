@@ -1,0 +1,11 @@
+# version 0.3
+robot_model:
+  name: Platform # Delivery
+  #footprint: [[-0.325, -0.325], [-0.325, 0.325], [0.325, 0.325], [0.46, 0.0], [0.325, -0.325]]
+  original_side_dist: 0.27
+  side_dist : 0.27
+  front_dist: 0.27
+  back_dist: 0.27
+  wheel_to_base_dist: 0.0
+  inscribed_radius: 0.27
+  extra_safety_check_dist: 0.27

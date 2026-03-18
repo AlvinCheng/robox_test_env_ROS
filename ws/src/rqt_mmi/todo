@@ -1,0 +1,36 @@
+* add self_phase_val check in ground cal test
+* fix led tests
+* stop all the other nodes in deploy
+* do not stop ground camera node????
+* check how long has the ground camera been up. (log file in logs/ground_camera_pub/**.log)
+
+
+#2019-11-27
+1.tilt issue
+2.rgb test optimization
+3.bottom tof test with ground camera opening
+4.ground camera tf calibration --user dialog issue
+5.head tof tf calibration issue  ----fixed
+6.encoder function check
+
+
+#2020-07-30
+head_tof
+bottom_tof
+model name
+bottom st
+bottom st bootloader
+image
+kernel
+
+model name/image /kernel  waiting update.....
+
+
+
+#new motherboar test
+1.update image for ddr4 
+2.update motherboad firmware 11.0 3  with bootloader
+
+20220429
+1. first try ping www.baidu.com then make sure network is working
+

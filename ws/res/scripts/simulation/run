@@ -1,0 +1,68 @@
+#!/bin/bash
+
+if [[ $# != 2 ]]; then
+  echo -e "Usage: run <-m|-cm|-l|-v> <.tar.gz file>
+  -m:\tmapping
+  -cm:\tcontinue mapping
+  -l:\tlocalization
+  -v:\tvisualization"
+  exit 1
+fi
+
+command_path=$0
+option=$1
+file_path=$2
+
+command_directory=$(dirname $command_path)
+workspace=$command_directory/../../../
+filename=$(basename $file_path)
+
+ext=${filename##*.}
+if [[ $ext == "gz" ]]; then
+  filename_no_ext=$(basename $file_path .tar.gz)
+  target_directory=$(dirname $file_path)/$filename_no_ext
+  echo -e "\nExtracting $filename to $target_directory"
+  rm -r $target_directory
+  mkdir -p $target_directory
+  tar -xvf $file_path -C $target_directory
+  rosbag reindex $target_directory/slam_recordings/slam_bag.bag
+  python $command_directory/convert_bag.py $option $target_directory/slam_recordings/slam_bag.bag
+else
+  target_directory=$(dirname $file_path)/../
+  rm $target_directory/offline_results/ -rf
+fi
+
+source $workspace/devel/setup.bash
+mkdir -p $target_directory/offline_results/
+if [[ $option == "-m" ]]; then
+  roslaunch cartographer_ros online_temi.launch &
+elif [[ $option == "-cm" ]] || [[ $option == "-l" ]]; then
+  cp $target_directory/slam_recordings/*.pbstream ~/
+  roslaunch cartographer_ros online_temi.launch &
+elif [[ $option == "-ml" ]]; then
+  cp $target_directory/slam_recordings/*.pbstream ~/
+  roslaunch cartographer_ros online_temi.launch &
+  roslaunch relocation relocalization.launch &
+else
+  roscore &
+  rviz -d ${workspace}/res/slam/cartographer.rviz &
+fi
+sleep 2
+python res/zmq_framework_debug/static_transform1.py &
+python $command_directory/display_node.py $option &
+sleep 0.2
+rosbag play --clock -d 1 -s 1 $target_directory/slam_recordings/slam_bag_converted.bag
+### cartographer_pbstream_to_ros_map node is no longer used now
+# if [[ $option == "-m" ]] || [[ $option == "-cm" ]]; then
+#   sleep 5
+#   $command_directory/cartographer_pbstream_to_ros_map -pbstream_filename ~/slam_state.pbstream -map_filestem ~/slam_state
+#   mv ~/slam_state.* $target_directory/offline_results/
+#   mv ~/mapping_state.pbstream $target_directory/offline_results/
+# fi
+if [[ ${option} != "-v" ]]; then
+  if [[ ${option} == "-l" ]]; then
+    mv ~/slam_state.* $target_directory/offline_results/
+    mv ~/mapping_state.pbstream $target_directory/offline_results/
+  fi
+  mv ~/logs $target_directory/offline_results/
+fi

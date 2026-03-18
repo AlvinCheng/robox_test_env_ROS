@@ -1,0 +1,11 @@
+# version 0.3
+robot_model:
+  name: Temi # Delivery
+  #footprint: [[-0.325, -0.325], [-0.325, 0.325], [0.325, 0.325], [0.46, 0.0], [0.325, -0.325]]
+  original_side_dist: 0.17
+  side_dist : 0.17
+  front_dist: 0.09
+  back_dist: 0.08
+  wheel_to_base_dist: 0.12
+  inscribed_radius: 0.17
+  extra_safety_check_dist: 0.17

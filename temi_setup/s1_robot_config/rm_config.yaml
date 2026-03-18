@@ -1,0 +1,201 @@
+# version 0.3
+node_rate: 25
+
+#goto control
+goto_max_linear_velocity: 0.9 # max linear velocity
+goto_min_linear_velocity: 0.2 # min linear velocity
+look_ahead_distance_for_max_velocity: 0.8 # look ahead distance for max velocity
+look_ahead_distance_for_danger_velocity: 0.65 # look ahead distance for danger velocity
+look_ahead_distance_for_min_velocity: 0.17 # look ahead distance for min velocity
+anti_oscillation_linear_velocity: 0.25 # anti oscillation linear velocity
+anti_oscillation_angular_velocity: 0.2 # anti oscillation anular velocity
+min_look_ahead_distance: 0.17 # min look ahead distance
+goto_inplace_velocity_factor: 1.0 # in_place velocity multiplication factor
+goto_min_inplace_velocity: 0.5 # goto min in_place velocity
+goto_max_inplace_velocity: 1.5 # goto max in_place velocity
+
+
+stopping_distance: 0.5 # max stopping distance in top velocity
+straight_radius: 2.2 # min straight radius
+
+#Velocity check params 
+max_slowdown_linear_velocity: 0.65 # max slowdown linear velocity
+
+#goto mapping obstacle procedure
+goto_mapping_obstacle_max_angle: 1.0472 # goto mapping obstacle max angle from robot
+#--be_with - Main--
+bewith_close_to_far_mode: 0.8 # threshold from rotation to follow state
+bewith_far_to_close_mode: 0.7 # threshold from follow to rotation state
+#-be_with - Far-
+#follow - by velocities control
+bewith_far_linear_velocity_constant: 1.2 # bewithfar linear velocity constant
+bewith_far_angular_velocity_constant: 0.3 # bewithfar angularvelocity constant
+bewith_far_sharp_turn_angle: 0.7 # bewith_far start sharp turn angle
+bewith_far_sharp_turn_angular_velocity_constant: 1.6 # sharp turn angular velocity constant
+#rotate only (old)
+bewithfar_ux_angle: 1.4 # bewithfar ux angle
+bewithfar_angle_start_rotate: 0.875 # bewith_far angle to start rotate
+bewithfar_angle_end_rotate: 0.7 # bewith_far angle to end rotate
+bewith_far_anulgar_velocity_factor: 2.0 # anulgar velocity_factor
+bewith_far_max_anulgar_velocity: 1.5 # bewith far max anulgar velocity
+bewith_far_min_anulgar_velocity: 0.15 # bewith far min anulgar velocity
+#follow - by radius (old)
+follow_stop_before_target_range: 0.75 # stop before target_follow mode
+follow_max_ux_range: 3.5 # follow max ux range
+follow_ux_angle: 2.09 # ux switch angle
+follow_max_linear_velocity: 1.0 # max linear velocity
+follow_min_linear_velocity: 0.3 # min linear velocity
+follow_max_linear_velocity_radius: 3.0 # max velocity radius
+#-be_with - Close-
+bewithclose_dont_move_angle: 0.082 # bewithclose dont move small angle
+bewith_close_anulgar_velocity_factor: 3.0 # anulgar velocity_factor
+bewithclose_sensitive_angle: 0.35 # bewith_close small sensitive angle
+bewithclose_sensitive_velocity_factor: 1.0 # bewith_close sensitive velocity facotr
+bewith_close_max_anulgar_velocity: 2.0 # bewith close max anulgar velocity
+bewith_close_min_anulgar_velocity: 0.13 # bewith close min anulgar velocity
+#snap_to_user - Rotate
+snaptouser_anulgar_velocity_factor: 3.0 # anulgar velocity_factor
+#TurnBy - Rotate
+turnby_anulgar_velocity_factor: 8.0 # anulgar velocity_factor
+turnby_close_max_anulgar_velocity: 1.0 # turnby close max anulgar velocity
+turnby_close_min_anulgar_velocity: 0.5 # turnby close min anulgar velocity
+#snaptouser
+snaptouer_angular_velocity_factor: 1 # snaptouer angular velocity factor
+#SkidJoy
+skidjoy_operation_time: 0.8 # skidjoy operation time
+skidjoy_obstacle_abort_time: 0.3 # skidjoy obstacle abort time
+skidjoy_max_linear_velocity: 0.9 # skidjoy max linear velocity
+skidjoy_max_angular_velocity: 1.5 # skidjoy max angular velocity
+skidjoy_max_angular_during_radius_velocity: 0.2 # skidjoy max angular velocity
+skidjoy_max_angular_pure_inplace_velocity: 0.4 # skidjoy max angular velocity
+#Move By Camera
+MoveByCamera_max_linear_velocity: 0.4 # MoveToFollow max angular velocity
+MoveByCamera_min_linear_velocity: 0.15 # MoveByCamera_min_linear_velocity
+MoveByCamera_linear_velocity_constant: 1.2 # MoveToFollow linear velocity constant
+MoveByCamera_min_angular_velocity: 0.3 # MoveByCamera_min_angular_velocity
+MoveByCamera_max_angular_velocity: 0.8 # MoveByCamera_max_angular_velocity
+MoveByCamera_angular_velocity_constant: 0.02 # MoveToFollow angularvelocity constant
+MoveByCamera_sharp_turn_angle: 0.9 # MoveToFollow start sharp turn angle
+MoveByCamera_sharp_turn_angular_velocity_constant: 1.2 # sharp turn angular velocity constant
+MoveByCamera_target_distance: 4.0 # MoveToFollow target distance from robot
+MoveByCamera_stopping_distance: 0.0 # MoveToFollow stopping distance from target
+MoveByCamera_stopping_distance_before_obstacle: 0.65 # MoveToFollow stopping distance from obstacle
+#other(old)
+p_small_turn_thetha: 0.9 # 
+p_small_turn_linear: 1.0 # 
+control_max_ang_vel: 1.2 # 
+vc_print: false # Print vc?
+control_min_ang_vel: 0.5 # ang delta control
+into_lookat_mode: 1.0 # going to look at thresh
+into_follow_mode: 0.8 # going to follow at thresh
+control_switch_angle: 0.55 # control switch angle
+ux_angle: 1.0472 # ux switch angle
+ux_range: 3.0 # ux switch range
+limit_linear_ang1: 0.1 # limit_angular
+limit_linear_ang2: 1.0 # limit_angular
+limit_linear1: 0.8 # limit_linear
+limit_linear2: 2.0 # limit_linear
+desired_range: 0.6 # desired_range
+castor_slowdown_recovry_distance: 0.2 # 
+stop_slowdown_lin_dist: 0.10 # distance of minimum lin speed
+stop_slowdown_ang_ang: 6.0 # angle of minimum ang speed
+start_slowdown_lin_dist: 0.6 # distance for start of slowing lin speed
+start_slowdown_ang_ang: 74 # angle for start of slowing ang speed
+closed_loop_lin_cutoff_speed_: 0.05 # minimum open loop lin speed
+closed_loop_ang_cutoff_speed_: 0.25 # minimum open loop ang speed
+line_width: 0.01 # width of line for arcs and testing dynamic reconfigure
+p_slow_arc: 0.25 # angle for start of slowing ang speed
+p_slow_front_arc: 0.75 # angle for start of slowing ang speed
+p_front_arc: 0.75 # p front arc
+p_back_arc: 0.9 # p back arc
+p_front_corner_arc: 2.3 # p front corner arc
+p_front_side_corner_arc: 1.0 # p front arc
+max_slowdown_ang_vel: 1.0 # max ang vel in case of slow zone
+absolute_max_angular_velocity: 1.5 # velocity check absolute max angular velocity
+absolute_max_linear_velocity: 1.1 # velocity check absolute max linear velocity
+inplace_ang_vel_clipping: 1.5 # inplace angular velocity clipping
+res: 0.005 # zero angular vel angle
+coefflinear: 0.5 # coefflinear
+coeffAngRadius: 2 # coeffAngRadius
+coeffAngLinear: 2 # coeffAngLinear
+maxLinVel: 1.0 # maxLinVel
+coeffAngLine1: 0.0 # coeffAngLineDISTLINE
+coeffAngLine2: 0.5 # coeffAngLineYAWCURR
+linearAngularFactor: 1 # linearAngularFactor
+maxAngularVeloc: 0.2 # maxAngularVeloc
+coeffAngLine1LowR: 0.0 # coeffAngLineDISTLINELowR
+coeffAngLine2LowR: 0.5 # coeffAngLineYAWCURRLowR
+maxAngularVelocLowR: 0.2 # maxAngularVelocLowR
+
+Kp_BW: 1.0 # Kp_BW
+Ki_BW: 0.12 # Ki_BW
+Kd_BW: 0.1 # Kd_BW
+max_integrator_power_BW: 800 # max_integrator_power_BW
+linear_acc_ramp_BW: 10.0 # linear_acc_ramp_BW
+linear_dec_ramp_BW: 10.0 # linear_dec_ramp_BW
+angular_acc_ramp_BW: 10.0 # angular_acc_ramp_BW
+angular_dec_ramp_BW: 20.0 # angular_dec_ramp_BW
+startup_power_BW: 0 # startup_power_BW
+kinetic_friction_factor_BW: 1.0 # kinetic_friction_factor_BW
+
+
+Kp_GT: 0.8 # Kp_GT
+Ki_GT: 0.08 # Ki_GT
+Kd_GT: 0.0 # Kd_GT
+max_integrator_power_GT: 800 # max_integrator_power_GT
+linear_acc_ramp_GT: 0.1 # linear_acc_ramp_GT
+linear_dec_ramp_GT: 10.0 # linear_dec_ramp_GT
+angular_acc_ramp_GT: 0.1 # angular_acc_ramp_GT
+angular_dec_ramp_GT: 10.0 # angular_dec_ramp_GT
+startup_power_GT: 0 # startup_power_GT
+kinetic_friction_factor_GT: 1.0 # kinetic_friction_factor_GT
+
+Kp_MIMO: 6.0 # Kp_MIMO
+Ki_MIMO: 1.5 # Ki_MIMO
+Kd_MIMO: 0.0 # Kd_MIMO
+max_integrator_power_MIMO: 20 # max_integrator_power_MIMO
+mag_hall_threshold: 50 # mag_hall_threshold
+mimo_min_R: 0.0001 # mimo_min_R
+mimo_alpha: 1.0 # mimo_alpha
+use_IMM: 1 # use_IMM
+
+turnCoeff: 1.0 # turnCoeff
+turnLookAtMeCoeff: 0.5 # turnCoeff
+turnDiffAngle: 0.015 # turnDiffAngle
+turnDiffAngleStop: 0.015 # turnDiffAngleStop
+
+beWithTresh: 0.2 # beWithTresh
+
+lookAtVeloTik: 1.3 # lookAtVeloTik
+
+genericTurnVelo: 1.0 # turnByVelo
+
+turnByVelo: 0.35 # turnByVelo
+
+look_ahead: 50 # look_ahead
+
+diff_radius: 0.3 # diff_radius
+
+train_mode_: false # train_mode_
+
+train_linear: 0.5 # train_linear
+
+train_angular: 1.0 # train_angular
+
+dock_Kp_vel_ang: 0.1 # Kp_vel_ang
+dock_Kp_vel_lin: 0.15 # Kp_vel_lin
+
+docking_enable_gcam_detection: false # enable gcam detection for docking
+docking_station_distance_from_goto_backward: 0.3 # meter
+docking_wall_distance_to_baselink: 0.2
+docking_wall_distance_to_wheellink: 0.32
+initial_docking_pose_to_docking_wheel_pose_distance: 0.15
+docking_to_yaml_max_allowed_distance: 0.4
+
+#velocity smooth
+velocity_smooth: false # slow_down_velocity_flag
+accel_lim_v: 10 #10
+accel_lim_w: 10 #10
+
+# Optional parameters
+decel_factor: 1.0

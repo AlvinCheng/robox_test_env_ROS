@@ -1,0 +1,200 @@
+[
+{
+"_id": "efa3f230-86e0-11ef-a226-b9db62bc13a9",
+"subsystem": "multiple",
+"packageName": "multiple",
+"version": 13404,
+"versionName": "13404 Production",
+"payloadIds": [
+"bad25430-86df-11ef-a9a1-0f0be579db1f",
+"04144c70-248a-11ee-b160-9dfd0674a82c",
+"d9a01560-5880-11ef-968e-bb86bbe4a557",
+"511e3590-13eb-11ed-9c84-09912496fe90",
+"5ebe48f0-7953-11ef-968e-bb86bbe4a557",
+"b6c11d60-0dac-11ef-a5e1-bdde50a81b5d",
+"4ae555b0-873a-11ed-8e09-dbbfd461ac31",
+"d8b2c090-6499-11ec-9658-89920813cb95",
+"1cfbcbe0-dbda-11ec-ab55-212eb2d1d067",
+"cb784610-5880-11ef-968e-bb86bbe4a557",
+"f661fdd0-5880-11ef-979c-c7e70165c22d",
+"55a9b220-50e9-11ed-8479-71ef072a5a36",
+"239f9fb0-873a-11ed-8e09-dbbfd461ac31",
+"0f2676f0-68f5-11ef-968e-bb86bbe4a557",
+"68950e90-68f5-11ef-968e-bb86bbe4a557"
+],
+"releaseNotes": {
+"bugFixesList": [
+],
+"whatsNewList": [
+]
+},
+"timestamp": "2024-10-10T08:23:32.307Z",
+"payloads": [
+{
+"_id": "04144c70-248a-11ee-b160-9dfd0674a82c",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.youtubeskill.usa.new",
+"version": 646,
+"versionName": "0.1.0-USA",
+"md5": "eb83ea3aa619f981701471cc849f447e",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/cc3a2100-d9f6-4032-b1a2-0c78e3750b07.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/cc3a2100-d9f6-4032-b1a2-0c78e3750b07.apk",
+"timestamp": "2023-07-17T10:09:28.758Z"
+},
+{
+"_id": "0f2676f0-68f5-11ef-968e-bb86bbe4a557",
+"subsystem": "robox",
+"packageName": "robox",
+"version": 13407,
+"versionName": "13407",
+"md5": "839ff9e0a488758ca1f69810c4cfd631",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/b7b097b2-e455-43bf-b524-3470d18ce2be.gz",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/b7b097b2-e455-43bf-b524-3470d18ce2be.gz",
+"timestamp": "2024-09-02T06:32:00.223Z"
+},
+{
+"_id": "1cfbcbe0-dbda-11ec-ab55-212eb2d1d067",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.camera.usa",
+"version": "710",
+"versionName": "0.1.0-USA",
+"md5": "8944db7c124ce92eb8244ad7c933d296",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/09d8bd08-b7eb-4584-9429-477c611b9ecb.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/09d8bd08-b7eb-4584-9429-477c611b9ecb.apk",
+"timestamp": "2022-05-25T03:23:57.726Z"
+},
+{
+"_id": "239f9fb0-873a-11ed-8e09-dbbfd461ac31",
+"subsystem": "android",
+"packageName": "androidV3",
+"version": 20221220,
+"versionName": "20221220",
+"md5": "222b632123f2f387b652d10587a55f43",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/e3bdcba7-a300-40b3-bfbb-6afa3cfb3165.zip",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/e3bdcba7-a300-40b3-bfbb-6afa3cfb3165.zip",
+"timestamp": "2022-12-29T05:32:09.387Z"
+},
+{
+"_id": "4ae555b0-873a-11ed-8e09-dbbfd461ac31",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.iheart.usa",
+"version": 487,
+"versionName": "0.1.0-USA",
+"md5": "d5fb7faaf1a4dfb18f3a9e15b78be2a8",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/87c38b03-080c-4fe8-826b-f4f4f70c3fd2.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/87c38b03-080c-4fe8-826b-f4f4f70c3fd2.apk",
+"timestamp": "2022-12-29T05:33:15.275Z"
+},
+{
+"_id": "511e3590-13eb-11ed-9c84-09912496fe90",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.videodemo.usa",
+"version": 298,
+"versionName": "0.1.0-usa",
+"md5": "ae0ddc1d00ad6cc1c87eac793eabfa96",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/b4014501-01cd-4968-9094-06a7fd40b2b6.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/b4014501-01cd-4968-9094-06a7fd40b2b6.apk",
+"timestamp": "2022-08-04T11:48:11.753Z"
+},
+{
+"_id": "55a9b220-50e9-11ed-8479-71ef072a5a36",
+"subsystem": "skill",
+"packageName": "com.robotemi.launcher.captiveportal",
+"version": 24,
+"versionName": "1.0.24",
+"md5": "00d8422b20e91faf04ae3d85905e12ee",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/89b24824-f9a5-4e54-b36b-f0d8a5619b40.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/89b24824-f9a5-4e54-b36b-f0d8a5619b40.apk",
+"timestamp": "2022-10-21T02:37:41.314Z"
+},
+{
+"_id": "5ebe48f0-7953-11ef-968e-bb86bbe4a557",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.newsskill.usa",
+"version": 774,
+"versionName": "0.1.0-USA",
+"md5": "59b9d23430a367586dc9d0a63746ceb9",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/8503dcee-1897-4637-b01e-6c648c20f0aa.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/8503dcee-1897-4637-b01e-6c648c20f0aa.apk",
+"timestamp": "2024-09-23T02:27:25.054Z"
+},
+{
+"_id": "68950e90-68f5-11ef-968e-bb86bbe4a557",
+"subsystem": "robox",
+"packageName": "robox_3588",
+"version": 113407,
+"versionName": "113407",
+"md5": "9fb9432a1f59d3a932b3cd3283038d22",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/5a51eccd-5647-4e43-b7e2-38eca6b65a68.gz",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/5a51eccd-5647-4e43-b7e2-38eca6b65a68.gz",
+"timestamp": "2024-09-02T06:34:30.262Z"
+},
+{
+"_id": "b6c11d60-0dac-11ef-a5e1-bdde50a81b5d",
+"version": 437,
+"versionName": "0.1.0-USA",
+"packageName": "com.roboteam.teamy.knowledgeskill.usa",
+"subsystem": "skill",
+"md5": "a47826105b64ba3ed9ea0c46e797b64a",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/com.roboteam.teamy.knowledgeskill-437-usa-release-bitrise-signed.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/com.roboteam.teamy.knowledgeskill-437-usa-release-bitrise-signed.apk",
+"timestamp": "2024-05-09T02:34:52.342Z"
+},
+{
+"_id": "bad25430-86df-11ef-a9a1-0f0be579db1f",
+"subsystem": "launcher",
+"packageName": "com.roboteam.teamy.usa",
+"version": 18097,
+"versionName": "18097-usa",
+"md5": "93c51a87a9e4ab872adcc11c79d88480",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/d52f6eb3-ed90-4846-9465-10343371f16b.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/d52f6eb3-ed90-4846-9465-10343371f16b.apk",
+"timestamp": "2024-10-10T08:14:54.195Z"
+},
+{
+"_id": "cb784610-5880-11ef-968e-bb86bbe4a557",
+"subsystem": "skill",
+"packageName": "com.robotemi.browser",
+"version": 12,
+"versionName": "1.12",
+"md5": "e1e42adc441515dfa6560f09f79eb77b",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/153fcfff-068c-483f-a0f9-0753e4ab9405.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/153fcfff-068c-483f-a0f9-0753e4ab9405.apk",
+"timestamp": "2024-08-12T07:59:26.449Z"
+},
+{
+"_id": "d8b2c090-6499-11ec-9658-89920813cb95",
+"subsystem": "skill",
+"packageName": "com.roboteam.temi.find.usa",
+"version": "335",
+"versionName": "0.1.0-USA",
+"md5": "fbceec6a50fb9715a8323447c43f8950",
+"canonicalUrl": "https://temi-ota-updates.s3.amazonaws.com/payloads/f5781cba-340f-4a41-9b7a-c5ab9e3644a1.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/f5781cba-340f-4a41-9b7a-c5ab9e3644a1.apk",
+"timestamp": "2021-12-24T09:14:07.001Z"
+},
+{
+"_id": "d9a01560-5880-11ef-968e-bb86bbe4a557",
+"subsystem": "skill",
+"packageName": "com.roboteam.teamy.weatherskill.usa",
+"version": 742,
+"versionName": "0.1.0-USA",
+"md5": "30a52f71a7e1d014f83898ccbd3f7d25",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/f0d4ebe4-173d-4487-a104-8ca0ec883e4b.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/f0d4ebe4-173d-4487-a104-8ca0ec883e4b.apk",
+"timestamp": "2024-08-12T07:59:50.197Z"
+},
+{
+"_id": "f661fdd0-5880-11ef-979c-c7e70165c22d",
+"subsystem": "skill",
+"packageName": "com.robotemi.face",
+"version": 13,
+"versionName": "1.13",
+"md5": "acc1dd1976a669846e4a0593601bb9da",
+"canonicalUrl": "https://temi-ota-updates.s3.us-east-1.amazonaws.com/payloads/c0832259-cccb-43a8-8be9-c0ccd36f770a.apk",
+"url": "https://temi-ota-updates.s3-accelerate.amazonaws.com/payloads/c0832259-cccb-43a8-8be9-c0ccd36f770a.apk",
+"timestamp": "2024-08-12T08:00:38.445Z"
+}
+]
+}
+]

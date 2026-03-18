@@ -1,0 +1,8 @@
+distance,angle,name,height,length,min_angle,max_angle
+1.05,3.759,Back_Left,0.25,0.0,0.0,0.0
+1.2,3.14,Turn_Cylinder,0.5,0.0,0.0,0.0
+1.60,2.5242,Back_Right,0.25,0.0,0.0,0.0
+1.50,5.8929,Big_Head_Cyl,0.91,0.0,0.0,0.0
+0.53,0.3995,Small_Ground_Cyl,0.25,0.0,0.0,0.0
+2.66,6.0471,Small_Left,0.25,0.0,0.0,0.0
+3.00,0.0,Front_Wall,0.33,0.62,6.1986,0.0464

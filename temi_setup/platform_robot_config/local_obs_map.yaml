@@ -1,0 +1,55 @@
+data_sources: ["laser", "ground", "head", "cliff"]
+
+laser:
+  type: 0
+  logp_occupied: 11.512 # log(0.9999/0.00001)
+  logp_unoccupied: -9.0
+  logp_hash_clear: -4.5
+  max_log_odds_for_belief: 0.0
+  large_occupancy: 20.0
+  deadzone_angles: [1.56, 1.83, 2.55, 2.68, 3.60, 3.70, 4.45, 4.72]
+
+ground:
+  type: 1
+  logp_occupied: 4.595 # log(99)
+  logp_unoccupied: -4.595
+  logp_hash_clear: -0.4595
+  max_log_odds_for_belief: 0.0
+  large_occupancy: 4.605
+  max_clear_height: 0.3
+  yaw_limit: 0.63
+  max_range: 1.5
+  # abyss
+  cliff_point_projection_hit_count: 10 
+  cliff_point_erase_time: 15
+  cliff_point_projection_distance_x: 0.26
+  cliff_point_projection_distance_y: 0.1 # used with -y and y to project in front of robot
+    
+head:
+  type: 2
+  logp_occupied: 4.595 # log(99)
+  logp_unoccupied: -4.595
+  logp_hash_clear: -0.4595
+  max_log_odds_for_belief: 0.0
+  large_occupancy: 4.605
+  max_points_num_as_obs_threshold: 2 # points num at 0m distance
+  min_points_num_as_obs_threshold: 1 # points num at 2m distance
+  min_z: 0.25
+  yaw_limit: 0.698
+  min_range: 0.0
+  max_clear_range: 3.0
+  tilt_angle_threshold: 3.14 # It means we will ignore this tilt threshold
+  temi_height: 1.05
+
+# front_st:
+#   type: 3
+
+# back_st:
+#   type: 4
+
+cliff:
+  type: 5
+  cliff_point_projection_hit_count: 10
+  cliff_point_erase_time: 15
+  cliff_point_projection_distance_x: 0.26
+  cliff_point_projection_distance_y: 0.1 # used with -y and y to project in front of robot

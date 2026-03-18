@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: motherboard
+Description: Description of motherboard
+Version: 0.0.0
+Cflags: 
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib 
+Requires: roscpp rosbag generic_lib tf temi_logger dynamic_reconfigure

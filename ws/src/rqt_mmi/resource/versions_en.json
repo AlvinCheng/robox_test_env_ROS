@@ -1,0 +1,127 @@
+{
+    "apkVersions": [
+        {
+            "actual": "",
+            "expected": "18097",
+            "key": "com.roboteam.teamy.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "710",
+            "key": "com.roboteam.teamy.camera.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "487",
+            "key": "com.roboteam.teamy.iheart.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "437",
+            "key": "com.roboteam.teamy.knowledgeskill.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "774",
+            "key": "com.roboteam.teamy.newsskill.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "742",
+            "key": "com.roboteam.teamy.weatherskill.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "646",
+            "key": "com.roboteam.teamy.youtubeskill.usa.new",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "335",
+            "key": "com.roboteam.temi.find.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "298",
+            "key": "com.roboteam.teamy.videodemo.usa",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "12",
+            "key": "com.robotemi.browser",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "97",
+            "key": "com.roboteam.teamy.engineering",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "13",
+            "key": "com.robotemi.face",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "62962514",
+            "key": "com.google.android.inputmethod.latin",
+            "passed": false  
+        }
+        ,
+        {
+            "actual": "",
+            "expected": "24",
+            "key": "com.robotemi.launcher.captiveportal",
+            "passed": false  
+        }
+    ],
+    "firmwareVersions": [
+        {
+            "actual": "",
+            "expected": "13.2.3",
+            "key": "mb_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "8.8.3",
+            "key": "audio_tilt_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "5.2.3",
+            "key": "head_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "1.1",
+            "key": "lidar_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "134.07",
+            "key": "robox_version",
+            "passed": false
+        },
+        {
+            "actual": "",
+            "expected": "20221102.192901",
+            "key": "lucky_star_tablet_version",
+            "passed": false
+        }
+    ]
+}

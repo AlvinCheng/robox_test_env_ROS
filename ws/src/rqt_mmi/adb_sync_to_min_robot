@@ -1,0 +1,2 @@
+#!/bin/bash
+rsync --progress -e "ssh -p 2222" -az --exclude '.git' --exclude 'resource/latest_fws/ls' --exclude 'resource/test_env' --exclude 'resource/latest_robox' . ninetripod@$1:/home/ninetripod/workspace/Robox/ROS/ws/src/rqt_mmi/

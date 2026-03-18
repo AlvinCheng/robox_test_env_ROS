@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: relocation
+Description: Description of relocation
+Version: 0.0.0
+Cflags: -I/home/temi/workspace/Robox/ROS/ws/src/relocation/include -I/home/temi/workspace/Robox/ROS/ws/src/relocation/src
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib -lrelocation
+Requires: geometry_msgs nav_msgs roscpp sensor_msgs std_msgs tf

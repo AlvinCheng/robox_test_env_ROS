@@ -1,0 +1,158 @@
+version: 0.1
+
+# below node nums must match what defined in NodeNum in defines.h file
+# IMPORTANT: 
+#   * the order here is important, we use the order to bringup nodes
+robox_nodes:
+  -
+    name: health_monitor
+    node_num: 0
+    enabled: true # whether this node is started in boot script
+    hm_managed: true # whether this node gonna be managed by health_monitor and robot_manager
+    start_cmd: "taskset -c 0,1,2,3,4,5 rosrun health_monitor health_monitor_node"
+    wait_time: 2 # time to sleep after start this node before starting next
+    max_init_time: 10
+  -
+    name: monitor_wd
+    node_num: 1
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun monitor_wd monitor_wd_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -
+    name: motherboard
+    node_num: 2
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2,3 rosrun motherboard motherboard_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -
+    name: lidar
+    node_num: 3
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun lidar lidar_node"
+    wait_time: 0.2
+    max_init_time: 20
+  -
+    name: tilt
+    node_num: 4
+    enabled: false
+    hm_managed: false
+    start_cmd: "taskset -c 0,1,2 rosrun tilt tilt_node"
+    wait_time: 0.2
+    max_init_time: 20
+  -
+    name: command_parser
+    node_num: 5
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun command_parser command_parser_node"
+    wait_time: 0.2
+    max_init_time: 35
+  -  
+    name: depth
+    node_num: 6
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 2,3,4,5 rosrun depth depth_node"
+    wait_time: 0.2
+    max_init_time: 40
+  -  
+    name: robot_manager
+    node_num: 7
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2,3 rosrun robot_manager robot_manager_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -  
+    name: cartographer
+    node_num: 8
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2,3,4,5 rosrun cartographer_ros cartographer_node -configuration_directory ~/workspace/Robox/ROS/ws/res/slam/ -configuration_basename temi.lua"
+    wait_time: 0.2
+    max_init_time: 60
+  -  
+    name: navigation_map
+    node_num: 9
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun cartographer_ros navigation_map_node -configuration_directory ~/workspace/Robox/ROS/ws/res/slam/ -configuration_basename temi_mapping.lua"
+    wait_time: 0.2
+    max_init_time: 20
+  -  
+    name: dynamic_tracking
+    node_num: 10
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 1,2 rosrun dynamic_tracking dynamic_tracking_node"
+    wait_time: 0.2
+    max_init_time: 35
+  -  
+    name: local_obs_map
+    node_num: 11
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,4,5 rosrun local_obs_map local_obs_map_node"
+    wait_time: 0.2
+    max_init_time: 180
+  -  
+    name: ground_camera_pub
+    node_num: 12
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun ground_camera_pub ground_camera_pub_node"
+    wait_time: 0.2
+    max_init_time: 15
+  -  
+    name: docking
+    node_num: 13
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun docking docking_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -  
+    name: tof_bottom
+    node_num: 14
+    enabled: false
+    hm_managed: false
+    start_cmd: "taskset -c 0,1,2 rosrun tof_bottom tof_bottom_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -  
+    name: pbledmic
+    node_num: 15
+    enabled: false
+    hm_managed: false
+    start_cmd: "taskset -c 4,5 rosrun pbledmic pbledmic_node"
+    wait_time: 0.2
+    max_init_time: 30
+  -  
+    name: relocation
+    node_num: 16
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2,3,4,5 rosrun relocation relocation_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -  
+    name: charger_board
+    node_num: 17
+    enabled: true
+    hm_managed: true
+    start_cmd: "taskset -c 0,1,2 rosrun charger_board charger_board_node"
+    wait_time: 0.2
+    max_init_time: 10
+  -
+    name: xboxjoy
+    node_num: 18
+    enabled: true
+    hm_managed: false
+    start_cmd: "taskset -c 0,1,2 rosrun xboxjoy xboxjoy_node"
+    wait_time: 0.2
+    max_init_time: 10

@@ -1,0 +1,6 @@
+smooth 7 (fg_noise remove add _snr; 1103 svd0.25 cnn16 )
+sensitivity   FRR(conexant_microsemi)   FRR(microsemi)   FAR(conexant)   FAR2(microsemi)    FAR3(music)    FAR4(conexant tv+music)
+0.642         6.03                      9.38             2.61            1.29               5.93           1.04
+0.587         7.99                      12.47            2.61            0.00               3.71           0.26
+0.56          10.00                     15.80            1.95            0.00               2.97           0.00
+0.5462        12.02                     19.20            1.95            0.00               1.48           0.00

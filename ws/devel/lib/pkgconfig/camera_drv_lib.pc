@@ -1,0 +1,8 @@
+prefix=/home/temi/workspace/Robox/ROS/ws/devel
+
+Name: camera_drv_lib
+Description: Description of camera_drv_lib
+Version: 1.0.0
+Cflags: -I/home/temi/workspace/Robox/ROS/ws/src/hardware_interface/camera_drivers/. -I/home/temi/workspace/Robox/ROS/ws/src/hardware_interface/camera_drivers/inmotion/sdk -I/home/temi/workspace/Robox/ROS/ws/src/hardware_interface/camera_drivers/inmotion/sdk/os
+Libs: -L/home/temi/workspace/Robox/ROS/ws/devel/lib -lcamera_drv_lib
+Requires: 

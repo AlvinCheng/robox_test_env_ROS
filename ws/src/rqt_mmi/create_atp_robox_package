@@ -1,0 +1,27 @@
+#!/bin/bash
+# set -x
+UPDATE_DIRECTORY="rqt_mmi_latest"
+rm -rf *.tar.gz
+# check if ROS exist
+if [ -d "$UPDATE_DIRECTORY" ]; then
+    # Control will enter here if $DIRECTORY exists.
+    echo "Remove ROS folder and try again."
+    exit 0
+fi
+
+mkdir -p $UPDATE_DIRECTORY
+
+# copy devel folder and modify it
+echo "--1--------copy rqt_mmi folder"
+rsync -avPz --delete --exclude '.git' --exclude 'resource/latest_fws/ls' --exclude 'resource/test_env' --exclude $UPDATE_DIRECTORY . $UPDATE_DIRECTORY
+
+# pack them
+echo "--2--------generate the robox package"
+
+VERSION_NUM=$(date "+%Y%m%d-%H%M%S")
+tar czfv ${VERSION_NUM}_atp.tar.gz $UPDATE_DIRECTORY
+
+# clean up
+rm $UPDATE_DIRECTORY -rf
+
+echo "--5--------Finished! robox package: ${VERSION_NUM}_atp.tar.gz"

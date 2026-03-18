@@ -1,0 +1,86 @@
+#!/usr/bin/env python
+from rosbag import Bag
+from tf2_msgs.msg import TFMessage
+import sys
+import os
+import cv2
+from cv_bridge import CvBridge, CvBridgeError
+import numpy as np
+
+if (len(sys.argv) != 2):
+  print("Second arg should be the name of the bag, ex: python show_image_from_bag.py bag_name.bag")
+else:
+  Bag_name = sys.argv[1]
+  Bag_name_no_ext = os.path.splitext(Bag_name)[0]
+  bridge = CvBridge()
+  depth_counter = 0
+  ground_counter = 0
+  with Bag(Bag_name, 'r') as Y:
+    for topic, msg, t in Bag(Bag_name):
+      if topic == '/depth_recorder':
+        depth_counter += 1
+        try:
+          cv_rgb_image = bridge.imgmsg_to_cv2(msg.rgb, "8UC3")
+          if cv_rgb_image is None:
+            print("cv_rgb_image is None ")
+          else:
+            dimensions = cv_rgb_image.shape
+            if dimensions[0] <= 0 or dimensions[1] <= 0:
+              print("Wrong image size: ", dimensions)
+            else:
+              cv2.imshow("RGB", cv_rgb_image)
+              cv2.waitKey(30)
+
+          cv_flags_image = bridge.imgmsg_to_cv2(msg.flags, "8UC1")
+          if cv_flags_image is None:
+            print("cv_flags_image is None ")
+          else:
+            dimensions = cv_flags_image.shape
+            if dimensions[0] <= 0 or dimensions[1] <= 0:
+              print("Wrong image size: ", dimensions)
+            else:
+              cv2.imshow("flags", cv_flags_image)
+              cv2.waitKey(30)
+
+          cv_phase_image = bridge.imgmsg_to_cv2(msg.phase, "16UC1")
+          if cv_phase_image is None:
+            print("cv_phase_image is None ")
+          else:
+            dimensions = cv_phase_image.shape
+            if dimensions[0] <= 0 or dimensions[1] <= 0:
+              print("Wrong image size: ", dimensions)
+            else:
+              # Normalize to range
+              # result = cv2.normalize(cv_phase_image, cv_phase_image, 0, 255, norm_type=cv2.NORM_MINMAX)
+              res = np.float32(cv_phase_image)
+              res = res / 2000
+              cv2.imshow("phase", res)
+              cv2.waitKey(30)
+          print('show image: ', depth_counter)
+        except CvBridgeError as e:
+          print(e)
+      elif topic == '/ground_raw_snapshot':
+        ground_counter += 1
+        try:
+          cv_depth_image = bridge.imgmsg_to_cv2(msg.depth, "16UC1")
+          if cv_depth_image is None:
+            print("cv_depth_image is None ")
+          else:
+            dimensions = cv_depth_image.shape
+            if dimensions[0] <= 0 or dimensions[1] <= 0:
+              print("Wrong image size: ", dimensions)
+            else:
+              resize_factor = 4
+              resized_img = cv2.resize(cv_depth_image, (dimensions[1] * resize_factor, dimensions[0] * resize_factor), interpolation=cv2.INTER_CUBIC)
+              cv2.imshow("Depth_mm", resized_img)
+              res = np.float32(resized_img)
+              res = res / 1000
+              cv2.imshow("Depth_m", res)
+              cv2.waitKey(100)
+
+          print('show image: ', ground_counter)
+        except CvBridgeError as e:
+          print(e)
+  cv2.waitKey(0)
+
+  print("Finished checking in bag")
